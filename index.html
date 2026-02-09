@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Example Site 2</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="topbar__brand">
+      <span class="badge" aria-hidden="true">◆</span>
+      <span class="topbar__text">replit</span>
+    </div>
+
+    <nav class="topbar__nav" aria-label="Навигация">
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#links">Links</a>
+    </nav>
+  </header>
+
+  <main class="center">
+    <section class="card" aria-labelledby="title">
+      <!-- Картинка №1 (inline SVG) -->
+      <img
+        class="card__icon"
+        alt="Иконка HTML5"
+        src="data:image/svg+xml;utf8,
+<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160' viewBox='0 0 160 160'>
+  <rect width='160' height='160' rx='24' fill='%231f2436'/>
+  <path d='M40 30h80l-7 90-33 10-33-10-7-90z' fill='%23E44D26'/>
+  <path d='M80 127l27-7 6-74H80v81z' fill='%23F16529'/>
+  <path d='M80 52H57l2 18h21V52zm0 36H61l2 18 17 5V88z' fill='%23EBEBEB'/>
+  <path d='M80 52v18h20l-2 18H80v23l17-5 2-18H80V52z' fill='%23FFFFFF'/>
+</svg>" />
+
+      <h1 id="title" class="card__title">Example Site 2</h1>
+      <p class="card__meta">Created by <strong>WD4E-HTML</strong></p>
+      <p class="card__meta">Remixed from <span>cmoy11/WD4E_website2</span></p>
+
+      <a class="btn" href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">
+        Remix this app
+      </a>
+    </section>
+
+    <section id="about" class="below">
+      <h2>Что внутри</h2>
+      <p>Это учебная HTML5-страница с семантической разметкой, изображениями и внешней ссылкой.</p>
+
+      <h3>Требования проекта</h3>
+      <ul>
+        <li>Семантические теги (header, nav, main, section, footer)</li>
+        <li>Список минимум из 3 пунктов</li>
+        <li>Минимум 3 изображения с описательным alt</li>
+      </ul>
+    </section>
+
+    <section id="gallery" class="below">
+      <h2>Галерея</h2>
+
+      <div class="gallery">
+        <!-- Картинка №2 -->
+        <figure>
+          <img
+            alt="Абстрактный пейзаж: горы и солнце"
+            src="data:image/svg+xml;utf8,
+<svg xmlns='http://www.w3.org/2000/svg' width='600' height='360' viewBox='0 0 600 360'>
+  <rect width='600' height='360' rx='20' fill='%23111522'/>
+  <circle cx='470' cy='90' r='46' fill='%23ffd36b'/>
+  <path d='M0 290L160 150L320 300L430 210L600 320V360H0z' fill='%232b3350'/>
+  <path d='M0 320L120 220L260 320L360 250L600 340V360H0z' fill='%23202a45'/>
+</svg>" />
+          <figcaption>Pic 1</figcaption>
+        </figure>
+
+        <!-- Картинка №3 -->
+        <figure>
+          <img
+            alt="Абстрактный город: здания и окна"
+            src="data:image/svg+xml;utf8,
+<svg xmlns='http://www.w3.org/2000/svg' width='600' height='360' viewBox='0 0 600 360'>
+  <rect width='600' height='360' rx='20' fill='%230f1320'/>
+  <rect x='80' y='90' width='120' height='220' fill='%232b3350'/>
+  <rect x='230' y='60' width='150' height='250' fill='%231f2436'/>
+  <rect x='410' y='110' width='110' height='200' fill='%23202a45'/>
+  <g fill='%23cfd6ff' opacity='0.65'>
+    <rect x='105' y='120' width='18' height='18'/><rect x='140' y='120' width='18' height='18'/><rect x='175' y='120' width='18' height='18'/>
+    <rect x='105' y='155' width='18' height='18'/><rect x='140' y='155' width='18' height='18'/><rect x='175' y='155' width='18' height='18'/>
+    <rect x='255' y='95' width='18' height='18'/><rect x='290' y='95' width='18' height='18'/><rect x='325' y='95' width='18' height='18'/>
+    <rect x='255' y='130' width='18' height='18'/><rect x='290' y='130' width='18' height='18'/><rect x='325' y='130' width='18' height='18'/>
+  </g>
+</svg>" />
+          <figcaption>Pic 2</figcaption>
+        </figure>
+
+        <!-- Картинка №4 (можно больше 3 — это ок) -->
+        <figure>
+          <img
+            alt="Абстрактная чашка кофе на столе"
+            src="data:image/svg+xml;utf8,
+<svg xmlns='http://www.w3.org/2000/svg' width='600' height='360' viewBox='0 0 600 360'>
+  <rect width='600' height='360' rx='20' fill='%23111522'/>
+  <rect x='0' y='260' width='600' height='100' fill='%23202a45'/>
+  <ellipse cx='270' cy='210' rx='110' ry='38' fill='%232b3350'/>
+  <path d='M190 135h160v90c0 45-35 80-80 80s-80-35-80-80v-90z' fill='%23cfd6ff'/>
+  <ellipse cx='270' cy='150' rx='88' ry='22' fill='%23b8c0ff'/>
+  <ellipse cx='270' cy='150' rx='70' ry='16' fill='%234a2c1f' opacity='0.9'/>
+  <path d='M350 165c40-8 58 12 58 34s-18 42-58 34' fill='none' stroke='%23cfd6ff' stroke-width='16' stroke-linecap='round'/>
+</svg>" />
+          <figcaption>Pic 3</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="links" class="below">
+      <h2>Полезные ссылки</h2>
+      <p>
+        Документация по HTML:
+        <a href="https://developer.mozilla.org/docs/Web/HTML" target="_blank" rel="noopener noreferrer">
+          MDN HTML
+        </a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026</p>
+  </footer>
+</body>
+</html>
